@@ -1,0 +1,32 @@
+# Broker — Interactive Brokers
+ib_insync>=0.9.86
+
+# Market data (free, no API key required)
+yfinance>=0.2.40
+
+# Data & analysis
+pandas>=2.0.0
+numpy>=1.24.0
+ta>=0.11.0          # Technical analysis indicators (RSI, MACD, Bollinger Bands, etc.)
+scipy>=1.11.0
+
+# News sentiment (no API key needed — pure NLP)
+nltk>=3.8.0
+vaderSentiment>=3.3.2
+
+# Storage
+sqlalchemy>=2.0.0
+
+# Scheduling
+apscheduler>=3.10.0,<4.0.0
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.18.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+pytz>=2024.1
+tenacity>=8.2.0     # Retry logic for API calls
+loguru>=0.7.0       # Clean structured logging

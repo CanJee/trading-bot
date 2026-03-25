@@ -1,0 +1,41 @@
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Bot runtime files (auto-generated) ───────────────────────────────────────
+db/
+logs/
+
+# ── IB Gateway installer (large binary) ──────────────────────────────────────
+*.sh
+*.deb
+
+# ── Screenshots / misc artifacts ─────────────────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+
+# ── IDE & OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Claude Code session data ──────────────────────────────────────────────────
+.claude/
